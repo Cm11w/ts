@@ -1,1 +1,1 @@
-![bounty](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg)![rank](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/Cm11w/ts/rank.svg)![reward](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/Cm11w/ts/reward.svg)
+![](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg) ![](https://make.fun/badge/Cm11w/ts/rank.svg) ![](https://make.fun/badge/Cm11w/ts/reward.svg)
